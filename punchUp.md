@@ -5,13 +5,10 @@
 For my punch-up, I’m adding a **theme picker** to my portfolio. Visitors can switch between different looks of my site so they can see the kinds of styles I can design. Each theme will have a different vibe, showing off my range and design flexibility!
 
 The themes I’m planning:  
-- **Normal** - Pink, cute easy to use, simple but cute
-- **Minimalist** – clean, modern, super simple  
-- **Dark / Sleek** – bold, professional(for the tech bros) 
-- **Playful / Fun** – colorful, friendly, approachable
-- **Optional Seasonal / Mood Mode** – changes with the season or time of day? 
+- **Normal/** -  Soft colours and cute easy to use, simple but cute
+- **Cute** – Digital toy / charm theme inspired by cute objects, tiny collectibles, charms. Stickers, paper scraps, tabs, washi tape, business cards, little objects 
 
-The idea is that users pick a theme via a dropdown or toggle, and their choice sticks for their next visit using **LocalStorage**.
+The idea is that users pick a theme via a clickable icon on the homepage, and their choice sticks for their next visit using **LocalStorage**.
 
 ---
 
